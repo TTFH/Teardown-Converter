@@ -317,6 +317,37 @@ vector<LevelInfo> LoadLevels(string filter) {
 			LevelInfo info = { dlc_missions[i][0], dlc_missions[i][1], dlc_missions[i][2], dlc_missions[i][3] };
 			levels.push_back(info);
 		}
+	} else if (filter == "Rally") {
+		const char* dlc_missions[][4] = {
+			{ "driftwood", "driftwood", "Driftwood", "A sawmill by the river in the north." },
+			{ "driftwood", "driftwood_rally", "Driftwood Rally", "A sawmill by the river in the north." },
+			{ "figureeigth", "figureeigth", "Figure 8", "A classic rally track. Better watch both ways at the intersection." },
+			{ "figureeigth", "figureeigth_rally", "Figure 8 Rally", "A classic rally track. Better watch both ways at the intersection." },
+			{ "frozenlake", "frozenlake", "Frozen Lake", "The ice is thick enough to drive on, but watch out in case someone blows a hole in it. There is cold water underneath." },
+			{ "frozenlake", "frozenlake_rally", "Frozen Lake Rally", "The ice is thick enough to drive on, but watch out in case someone blows a hole in it. There is cold water underneath." },
+			{ "junkyard", "junkyard", "Junkyard", "The junkyard has hosted rally races for so long that it even has its own clubhouse and a car wash." },
+			{ "junkyard", "junkyard_rally", "Junkyard Rally", "The junkyard has hosted rally races for so long that it even has its own clubhouse and a car wash." },
+			{ "landmark", "landmark", "Landmark", "" }, // ???
+			{ "landmark", "landmark_rally", "Landmark Rally", "" }, // ???
+			{ "main", "main", "Hub", "Mission control for the entire Löckelle Rally Cup." },
+			{ "main", "main_rally", "Hub Rally", "Mission control for the entire Löckelle Rally Cup." },
+			{ "main", "main_podiumlogic", "Podium Logic", "" }, // ???
+			{ "monsterwood", "monsterwood", "Ski Resort", "A ski resort with multiple ski lifts and cozy cabins." },
+			{ "monsterwood", "monsterwood_rally", "Ski Resort Rally", "A ski resort with multiple ski lifts and cozy cabins." },
+			{ "quarry", "quarry", "Quarry", "A stone quarry where the finest materials are being excavated." },
+			{ "quarry", "quarry_rally", "Quarry Rally", "A stone quarry where the finest materials are being excavated." },
+			{ "woo", "woo", "Woo", "" }, // ???
+			{ "woo", "woo_rally", "Woo Rally", "" }, // ???
+			{ "woocircut", "woocircut", "Woo Circuit", "Gordon Woo's commercial rally track, featuring two grandstands, both with full bars." },
+			{ "woocircut", "woocircut_rally", "Woo Circuit Rally", "Gordon Woo's commercial rally track, featuring two grandstands, both with full bars." },
+			{ "woodways", "woodways", "Wood Ways", "Winding roads through a forest landscape." },
+			{ "woodways", "woodways_rally", "Wood Ways Rally", "Winding roads through a forest landscape." },
+		};
+		int dlc_missions_count = sizeof(dlc_missions) / sizeof(dlc_missions[0]);
+		for (int i = 0; i < dlc_missions_count; i++) {
+			LevelInfo info = { dlc_missions[i][0], dlc_missions[i][1], dlc_missions[i][2], dlc_missions[i][3] };
+			levels.push_back(info);
+		}
 	} else {
 		const char* others[][4] = {
 			{ "about", "about", "Credits", "" },
